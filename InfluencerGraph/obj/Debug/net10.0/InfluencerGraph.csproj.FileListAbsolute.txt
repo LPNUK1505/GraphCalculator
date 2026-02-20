@@ -1,0 +1,14 @@
+C:\CSharp Projects\InfluencerGraph\bin\Debug\net10.0\InfluencerGraph.exe
+C:\CSharp Projects\InfluencerGraph\bin\Debug\net10.0\InfluencerGraph.deps.json
+C:\CSharp Projects\InfluencerGraph\bin\Debug\net10.0\InfluencerGraph.runtimeconfig.json
+C:\CSharp Projects\InfluencerGraph\bin\Debug\net10.0\InfluencerGraph.dll
+C:\CSharp Projects\InfluencerGraph\bin\Debug\net10.0\InfluencerGraph.pdb
+C:\CSharp Projects\InfluencerGraph\obj\Debug\net10.0\InfluencerGraph.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp Projects\InfluencerGraph\obj\Debug\net10.0\InfluencerGraph.AssemblyInfoInputs.cache
+C:\CSharp Projects\InfluencerGraph\obj\Debug\net10.0\InfluencerGraph.AssemblyInfo.cs
+C:\CSharp Projects\InfluencerGraph\obj\Debug\net10.0\InfluencerGraph.csproj.CoreCompileInputs.cache
+C:\CSharp Projects\InfluencerGraph\obj\Debug\net10.0\InfluencerGraph.dll
+C:\CSharp Projects\InfluencerGraph\obj\Debug\net10.0\refint\InfluencerGraph.dll
+C:\CSharp Projects\InfluencerGraph\obj\Debug\net10.0\InfluencerGraph.pdb
+C:\CSharp Projects\InfluencerGraph\obj\Debug\net10.0\InfluencerGraph.genruntimeconfig.cache
+C:\CSharp Projects\InfluencerGraph\obj\Debug\net10.0\ref\InfluencerGraph.dll

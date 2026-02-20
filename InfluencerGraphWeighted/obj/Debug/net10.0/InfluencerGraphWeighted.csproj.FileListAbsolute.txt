@@ -1,0 +1,14 @@
+C:\CSharp Projects\InfluencerGraphWeighted\bin\Debug\net10.0\InfluencerGraphWeighted.exe
+C:\CSharp Projects\InfluencerGraphWeighted\bin\Debug\net10.0\InfluencerGraphWeighted.deps.json
+C:\CSharp Projects\InfluencerGraphWeighted\bin\Debug\net10.0\InfluencerGraphWeighted.runtimeconfig.json
+C:\CSharp Projects\InfluencerGraphWeighted\bin\Debug\net10.0\InfluencerGraphWeighted.dll
+C:\CSharp Projects\InfluencerGraphWeighted\bin\Debug\net10.0\InfluencerGraphWeighted.pdb
+C:\CSharp Projects\InfluencerGraphWeighted\obj\Debug\net10.0\InfluencerGraphWeighted.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharp Projects\InfluencerGraphWeighted\obj\Debug\net10.0\InfluencerGraphWeighted.AssemblyInfoInputs.cache
+C:\CSharp Projects\InfluencerGraphWeighted\obj\Debug\net10.0\InfluencerGraphWeighted.AssemblyInfo.cs
+C:\CSharp Projects\InfluencerGraphWeighted\obj\Debug\net10.0\InfluencerGraphWeighted.csproj.CoreCompileInputs.cache
+C:\CSharp Projects\InfluencerGraphWeighted\obj\Debug\net10.0\InfluencerGraphWeighted.dll
+C:\CSharp Projects\InfluencerGraphWeighted\obj\Debug\net10.0\refint\InfluencerGraphWeighted.dll
+C:\CSharp Projects\InfluencerGraphWeighted\obj\Debug\net10.0\InfluencerGraphWeighted.pdb
+C:\CSharp Projects\InfluencerGraphWeighted\obj\Debug\net10.0\InfluencerGraphWeighted.genruntimeconfig.cache
+C:\CSharp Projects\InfluencerGraphWeighted\obj\Debug\net10.0\ref\InfluencerGraphWeighted.dll
